@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartMath - Professional Test & Sertifikat</title>
+    <link rel="stylesheet" href="style (2).css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Dancing+Script:wght@700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <!-- 1-Bosqich: Kirish -->
+        <div id="auth-section" class="box">
+            <div class="logo">Smart<span>Math</span></div>
+            <h2>Onlayn Bilim Sinovi</h2>
+            <p style="text-align:center; color:#94a3b8; margin-bottom:20px;">Ismingizni kiriting va darajangizni aniqlang</p>
+            <input type="text" id="username" placeholder="Ism va Familiyangiz" required>
+            <input type="text" id="test-code" placeholder="Test kodi (10 yoki 11)" required>
+            <button onclick="startTest()">Testni Boshlash</button>
+        </div>
+
+        <!-- 2-Bosqich: Test Jarayoni -->
+        <div id="test-section" class="box hidden">
+            <div class="header-info">
+                <span id="user-display"></span>
+                <span id="timer">Vaqt: 10:00</span>
+            </div>
+            <div id="quiz-container"></div>
+            <button onclick="finishTest()">Natijani Ko'rish</button>
+        </div>
+
+        <!-- 3-Bosqich: Natija va Sertifikat -->
+        <div id="result-section" class="hidden">
+            <div class="box" style="margin-bottom: 20px;">
+                <h2>Test Yakunlandi!</h2>
+                <p id="result-text" style="text-align:center; font-size:18px;"></p>
+            </div>
+
+            <!-- SERTIFIKAT BLOKI -->
+            <div id="certificate" class="certificate-container">
+                <div class="cert-outer-border">
+                    <div class="cert-inner-border">
+                        <div class="cert-watermark">SmartMath</div>
+                        <div class="cert-header">SMARTMATH ACADEMY</div>
+                        <div class="cert-title">CERTIFICATE</div>
+                        <div class="cert-subtitle">OF ACHIEVEMENT</div>
+                        
+                        <div class="cert-award-text">THIS CERTIFICATE IS PROUDLY PRESENTED TO</div>
+                        <div class="cert-recipient-name" id="cert-name">-</div>
+                        
+                        <div class="cert-description" id="cert-desc">
+                            Has successfully completed the online examination and demonstrated outstanding performance.
+                        </div>
+                        
+                        <div class="cert-level" id="cert-level">-</div>
+                        
+                        <div class="cert-footer">
+                            <div class="footer-item">
+                                <div class="signature">SmartMath</div>
+                                <div class="label">Head of Academy</div>
+                            </div>
+                            <div class="cert-badge-gold">
+                                <span id="cert-badge-icon">🏆</span>
+                            </div>
+                            <div class="footer-item">
+                                <div class="date" id="cert-date">-</div>
+                                <div class="label">Date of Issue</div>
+                            </div>
+                        </div>
+                        <div class="cert-id" id="cert-id">Verify ID: SM-000000</div>
+                    </div>
+                </div>
+            </div>
+
+            <button onclick="window.print()" class="download-btn">📥 Sertifikatni Yuklab Olish (PDF)</button>
+            <button onclick="location.reload()" style="background:none; border:1px solid #6366f1; margin-top:10px; color:#fff;">Qaytadan Topshirish</button>
+        </div>
+    </div>
+
+    <script src="tests (2).js"></script>
+    <script src="script (2).js"></script>
+</body>
+</html>
